@@ -15,6 +15,7 @@ build/
 
 # Local embedded MongoDB data & lock files
 backend/.local-mongodb/
+frontend/backend/
 
 # Uploaded runtime files (keep folders via .gitkeep)
 backend/uploads/*
